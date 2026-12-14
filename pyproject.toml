@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sn-fusion"
+version = "0.1.0"
+description = "Deep Semi-smooth Newton Driven Network for Multi-Focus Image Fusion"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=2.0.1",
+    "torchvision>=0.15.2",
+    "numpy>=1.21.0",
+    "opencv-python>=4.5.0",
+    "PyYAML>=6.0",
+    "scikit-image>=0.19.0",
+    "tensorboard>=2.11.0",
+    "tqdm>=4.60.0",
+    "einops>=0.6.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

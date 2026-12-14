@@ -1,0 +1,13 @@
+in_channel: 6
+ratio_spatial: 1
+ratio_freq: 1
+depth: 6
+repeat: 1
+downsampling_ratio: 4
+coefficient: 4
+
+# Ablation switches
+use_edge_enhance: true
+use_learnable_edge: true
+use_sfm: true
+use_lem: true
